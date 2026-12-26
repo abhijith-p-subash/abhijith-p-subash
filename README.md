@@ -1,44 +1,25 @@
-#  Abhijith P Subash
+# Abhijith P Subash
 
-**Software Engineer • Tech Innovator • Entrepreneur**
+**Engineer · Product Builder · Entrepreneur**
 
-I’m Abhijith—an entrepreneurial software engineer driven by a passion for solving real-world problems and crafting meaningful solutions. I thrive on building innovative, user-centric products and scalable frameworks that enhance software quality, boost efficiency, and deliver lasting impact. My journey is fueled by curiosity, creativity, and a relentless drive to transform ideas into solutions that empower people and shape the future of technology.
+I like figuring out how things work, then building better ones.
 
----
+I started with circuit boards and firmware. Now I design, build and ship complete software products, from the first idea to the release.
 
-##  Featured Projects & Open Source
+### Things I've built
 
-- **FLAME-CORE** *(2024)*  
-  A modular npm package that streamlines Firebase operations—auth, database, storage—minimizing boilerplate and making backend tasks more efficient and developer-friendly.  
-  🔗 [npmjs.com/package/flame-core](https://www.npmjs.com/package/flame-core)
+- **[Ortu](https://ortu.abhijithpsubash.com/)**: a searchable history of everything you copy. Private, free and open source.
+- **[ReWryte](https://www.rewryte.in/)**: rewrite text in any app with one shortcut.
+- **[logscope](https://github.com/abhijith-p-subash/logscope)**: turns tangled cloud logs into one readable story per request.
+- **[FindMyBus](https://findmybus.abhijithpsubash.com)**: shows where your bus is and when it reaches you.
+- **[flame-core](https://github.com/abhijith-p-subash/flame-core)**: Firebase without the repeated setup code.
 
-- **NOEX-CLI** *(command-line tool)*  
-  Automates the creation and management of NOEX applications by generating production-ready APIs, templates, and integrations—enhancing development speed and reducing manual effort by roughly 50%.  
-  🔗 [npmjs.com/package/noex-cli](https://www.npmjs.com/package/noex-cli)
+### Built with
 
-- **NOEX-FRAMEWORK** *(MVC framework)*  
-  A robust foundation built on Node.js and Express, offering multi-database support, modular integrations, and enterprise-level features—designed for performance, security, and extensibility. Supported by NOEX-CLI for streamlined productivity.
-
----
-
-##  Philosophy & Vision
-
-With a foundation in agile software development and a future-first mindset, I focus on:
-
-- Turning technical vision into user-centric experiences  
-- Bridging engineering excellence with product leadership  
-- Mentoring and empowering developer communities  
-- Deepening domain knowledge in AI, WebAssembly, Rust, and developer tooling  
-
-Currently, I contribute to enterprise-grade systems at IBM while nurturing my open-source initiatives to expand the ecosystem.
+TypeScript · Rust · Node.js · React · Python · AI agents
 
 ---
 
-##  Connect & Engage
+**Think like an engineer, build like an owner.**
 
-- **Website / Portfolio**: [abhijithpsubash.com](https://abhijithpsubash.com)
-- **Email**: [abhijith.p.subash@gmail.com](mailto:abhijith.p.subash@gmail.com)  
-- **LinkedIn**: [linkedin.com/in/abhijith-p-subash-the-engineer](https://www.linkedin.com/in/abhijith-p-subash-the-engineer/)
-- **X (Twitter)**: [x.com/abhijith_p_su](https://x.com/abhijith_p_su)  
-
----
+[Website](https://abhijithpsubash.com) · [Blog](https://abhijithpsubash.com/blog/) · [LinkedIn](https://www.linkedin.com/in/abhijith-p-subash-the-engineer/) · [X](https://x.com/abhijith_p_su) · [Email](mailto:abhijith.p.subash@gmail.com)
